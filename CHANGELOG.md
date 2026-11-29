@@ -4,6 +4,15 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- `composer deploy -- <projekt>` sprawdza bramki projektu (`check:project`: lint, analiza, testy `Unit` i `Feature`)
+  oraz tylko paczkę `simplysmart/<projekt>` z paczkami, z których korzysta — każdą osobno (`vendor/bin/package-check`
+  z polygon); wdrożenie polygon nie uruchamia już testów paczek, które z niego korzystają. `composer check` sprawdza
+  wszystkie paczki, też każdą osobno, a zestaw PHPUnit `Packages` zniknął z `phpunit.xml`.
+
+## [13.2.0] - 2026-11-29
+
 ### Added
 
 - Zmienne `POLYGON_TEST_MYSQL_DATABASE`/`_USERNAME`/`_PASSWORD` (`.env.example`): osobna, pusta baza MySQL do `tests/Feature/Calendar/BookingConcurrencyTest.php` (test blokad wierszy — SQLite w pamięci nie blokuje); bez nich test jest pomijany.
@@ -11,6 +20,10 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 ### Changed
 
 - Wzór konfiguracji wdrożenia: `vendor/simplysmart/polygon/src/resources/deploy/deploy-vendor.env.example` (polygon w układzie `src/`); plik instalacji polygonu: `vendor/simplysmart/polygon/src/database/install/polygon.json`.
+- `simplysmart/polygon` 1.0.0: publiczna strona `/polygon` przed premierą z zapisem na start, zgodą na cookies
+  z ustawieniami kategorii, polityką prywatności i polityką cookies, przełącznikiem trybu kolorów oraz oknem „Dostępność”
+  (rozmiar tekstu A / AA / AAA, tryby WCAG i WCAG duży kontrast). Administrator danych w politykach:
+  `POLYGON_PRELAUNCH_CONTROLLER` i `POLYGON_PRELAUNCH_PRIVACY_EMAIL`.
 - Strona startowa (`/`): neutralna paleta szarości (Bleached Silk, First Star, Mountain Mist, Welded Iron, Black Olive) zamiast niebieskawej, w obu motywach jasnym i ciemnym.
 
 ## [13.1.0] - 2026-11-12
