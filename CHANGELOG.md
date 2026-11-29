@@ -4,6 +4,13 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- `composer deploy -- <projekt>` sprawdza bramki projektu (`check:project`: lint, analiza, testy `Unit` i `Feature`)
+  oraz tylko paczkę `simplysmart/<projekt>` z paczkami, z których korzysta — każdą osobno (`vendor/bin/package-check`
+  z polygon); wdrożenie polygon nie uruchamia już testów paczek, które z niego korzystają. `composer check` sprawdza
+  wszystkie paczki, też każdą osobno, a zestaw PHPUnit `Packages` zniknął z `phpunit.xml`.
+
 ## [13.2.0] - 2026-11-29
 
 ### Added

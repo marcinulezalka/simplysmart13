@@ -92,17 +92,25 @@
         "analyse": "phpstan analyse --memory-limit=1G",
         "check": [
             "Composer\\Config::disableProcessTimeout",
+            "@check:project",
+            "@check:packages"
+        ],
+        "check:project": [
+            "Composer\\Config::disableProcessTimeout",
             "@lint",
-            "@check:packages",
             "@analyse",
             "@test"
         ],
-        "check:packages": "for package in vendor/simplysmart/*/; do if grep -q '\"check\"' \"${package}composer.json\"; then echo \"> composer check (${package})\"; composer --working-dir=\"$package\" check || exit 1; fi; done",
+        "check:packages": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php vendor/bin/package-check"
+        ],
         "release": "@php vendor/bin/version-release",
         "private:install": "@php vendor/bin/composer-private",
         "deploy": [
             "Composer\\Config::disableProcessTimeout",
-            "@composer run-script check @no_additional_args",
+            "@composer run-script check:project @no_additional_args",
+            "@php vendor/bin/package-check",
             "@php vendor/bin/deploy"
         ]
     },

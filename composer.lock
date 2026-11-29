@@ -3277,7 +3277,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "6712dfb8285dde607ea4796ec167e02df5a84b73"
+                "reference": "9cb35189b891f87674ffbd19fa19d53d6d27aafb"
             },
             "require": {
                 "ext-bcmath": "*",
@@ -3296,6 +3296,7 @@
             "bin": [
                 "bin/composer-private",
                 "bin/deploy",
+                "bin/package-check",
                 "bin/polygon-cron",
                 "bin/version-release"
             ],
