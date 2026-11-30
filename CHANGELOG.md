@@ -13,6 +13,9 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - `composer deploy -- <projekt>` znajduje konfigurację projektu także w dowolnym podkatalogu
   `infrastructure/deploy/vendors/<katalog>/<projekt>.env`, np. po zmianie nazwy projektu w dotychczasowym katalogu
   (polygon 4e3f1d9).
+- Kalendarz polygon: długość slotu na jeden dzień z przeliczeniem kolejki wykonawcy (nowa tabela
+  `resource_schedule_days` — wdrożenie uruchamia migrację), kolejka nadliczbowych od końca ostatniego pełnego slotu
+  i slot grafiku od 1 minuty (polygon 210e0a9).
 
 ### Security
 
