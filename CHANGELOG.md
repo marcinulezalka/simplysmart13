@@ -11,6 +11,14 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
   z polygon); wdrożenie polygon nie uruchamia już testów paczek, które z niego korzystają. `composer check` sprawdza
   wszystkie paczki, też każdą osobno, a zestaw PHPUnit `Packages` zniknął z `phpunit.xml`.
 
+### Security
+
+- Symfony 8.2.0 (`symfony/mailer`, `symfony/routing`, `symfony/http-kernel` i pozostałe): poprawki podatności — atak
+  pośrodku mógł obejść `MAIL_REQUIRE_TLS` i wstrzyknąć odpowiedzi serwera po STARTTLS, a generowane adresy mogły
+  wskazywać inny host.
+- simplysmart/polygon z nagłówkami bezpieczeństwa każdej odpowiedzi, odporniejszym liczeniem błędnych PIN-ów
+  i ochroną przed SSRF; `.env.example` ma nowe klucze `POLYGON_HMAC_KEY` i `POLYGON_TRUSTED_PROXIES`.
+
 ## [13.2.0] - 2026-11-29
 
 ### Added
