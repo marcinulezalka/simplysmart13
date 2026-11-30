@@ -3273,11 +3273,11 @@
         },
         {
             "name": "simplysmart/polygon",
-            "version": "dev-feature/wiki-docs-preview",
+            "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "2da60f48ba706ec5d9fa7f7c4548581bff0ff340"
+                "reference": "1d835922a5e2539300dd8707ca10acb826fe7bfb"
             },
             "require": {
                 "ext-bcmath": "*",
