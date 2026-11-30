@@ -10,6 +10,9 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
   oraz tylko paczkę `simplysmart/<projekt>` z paczkami, z których korzysta — każdą osobno (`vendor/bin/package-check`
   z polygon); wdrożenie polygon nie uruchamia już testów paczek, które z niego korzystają. `composer check` sprawdza
   wszystkie paczki, też każdą osobno, a zestaw PHPUnit `Packages` zniknął z `phpunit.xml`.
+- `composer deploy -- <projekt>` znajduje konfigurację projektu także w dowolnym podkatalogu
+  `infrastructure/deploy/vendors/<katalog>/<projekt>.env`, np. po zmianie nazwy projektu w dotychczasowym katalogu
+  (polygon 4e3f1d9).
 
 ### Security
 
