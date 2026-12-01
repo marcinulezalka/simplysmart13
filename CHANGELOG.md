@@ -16,7 +16,7 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - Kalendarz polygon: długość slotu na jeden dzień z przeliczeniem kolejki wykonawcy (nowa tabela
   `resource_schedule_days` — wdrożenie uruchamia migrację), kolejka nadliczbowych od końca ostatniego pełnego slotu
   i slot grafiku od 1 minuty (polygon 210e0a9); przeliczenie kolejki jednego bloku i stała zmiana długości slotu
-  z przeliczeniem wszystkich przyszłych dni (polygon e4761ea).
+  z przeliczeniem wszystkich przyszłych dni (polygon e4761ea), także od wybranego dnia (polygon 4a0b32d).
 
 ### Security
 
