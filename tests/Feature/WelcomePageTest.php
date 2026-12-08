@@ -18,9 +18,8 @@ use Simplysmart\Polygon\View\ApplicationVersion;
 use Tests\TestCase;
 
 /**
- * Strona startowa (`/`, resources/views/welcome.blade.php): teksty z lang/pl/welcome.php, wersja z najnowszego
- * wydania w CHANGELOG.md,
- * style inline bez zewnętrznych arkuszy.
+ * Strona startowa (widok `welcome` trasy `/`, resources/views/welcome.blade.php): teksty z lang/pl/welcome.php,
+ * wersja z najnowszego wydania w CHANGELOG.md, style inline bez zewnętrznych arkuszy.
  */
 class WelcomePageTest extends TestCase
 {
@@ -37,9 +36,9 @@ class WelcomePageTest extends TestCase
         $version = $this->app->make(ApplicationVersion::class)->current();
         $this->assertNotNull($version);
 
-        $response = $this->get('/');
+        // Widok renderowany wprost: trasę `/` może zastąpić strona powitalna z paczki instalowanej w projekcie.
+        $response = $this->view('welcome');
 
-        $response->assertOk();
         $response->assertSee('został pomyślnie zainstalowany');
         $response->assertSee('Co zyskujesz na starcie?');
         $response->assertSee('Pełny audyt zmian (Audit Trail)');
