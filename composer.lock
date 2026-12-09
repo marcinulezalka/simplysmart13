@@ -3277,7 +3277,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "03c672af6394f80281a31ea03175541fe1660ebc"
+                "reference": "2faf85f11a7bab5fdf56c5606e7ce36dafa6403d"
             },
             "require": {
                 "ext-bcmath": "*",
