@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "794abb2363855fe9b7370e483bc5aed5",
+    "content-hash": "11473792b30d82ce9ef51cb7791c6f91",
     "packages": [
         {
             "name": "brick/math",
@@ -3277,7 +3277,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "90f7fd9687de774f350d28e83ea3b12f477d8a3a"
+                "reference": "03c672af6394f80281a31ea03175541fe1660ebc"
             },
             "require": {
                 "ext-bcmath": "*",
@@ -3367,6 +3367,85 @@
             "support": {
                 "issues": "https://github.com/marcinulezalka/simplysmart-polygon/issues",
                 "source": "https://github.com/marcinulezalka/simplysmart-polygon"
+            },
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
+            "name": "simplysmart/shop",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/simplysmart/shop",
+                "reference": "785a6dcf6216b9330ec4f85951670f06a5a99c02"
+            },
+            "require": {
+                "laravel/framework": "^13.0",
+                "php": "^8.4",
+                "simplysmart/polygon": "@dev"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.27",
+                "phpstan/phpstan": "^2.1"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Simplysmart\\Shop\\Providers\\ShopServiceProvider",
+                        "Simplysmart\\Shop\\Providers\\ShopAdminServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Simplysmart\\Shop\\Database\\Seeders\\": "src/database/seeders/",
+                    "Simplysmart\\Shop\\": "src/app/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Simplysmart\\Shop\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "pint --test"
+                ],
+                "format": [
+                    "pint"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=512M"
+                ],
+                "check": [
+                    "@lint",
+                    "@analyse"
+                ]
+            },
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "Marcin Ulezalka",
+                    "email": "marcin.ulezalka@simplysmart.pl",
+                    "role": "Founder"
+                }
+            ],
+            "description": "Shop: paczka sklepu internetowego na mechanizmie stref simplysmart/polygon — witryna i panel klienta (strefa shop) oraz panel sklepu /admiro (strefa shop_admin).",
+            "homepage": "https://github.com/marcinulezalka/simplysmart-shop",
+            "keywords": [
+                "ecommerce",
+                "polygon",
+                "shop",
+                "simplysmart"
+            ],
+            "support": {
+                "issues": "https://github.com/marcinulezalka/simplysmart-shop/issues",
+                "source": "https://github.com/marcinulezalka/simplysmart-shop"
             },
             "transport-options": {
                 "symlink": true,
@@ -9324,7 +9403,8 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
-        "simplysmart/polygon": 20
+        "simplysmart/polygon": 20,
+        "simplysmart/shop": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
