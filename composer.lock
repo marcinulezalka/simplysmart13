@@ -3277,7 +3277,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/board",
-                "reference": "97d8fdd250a482f3d4e93de6653e537ac1ae8945"
+                "reference": "b4180d4ebb90f7d79e503db649357813715e2722"
             },
             "require": {
                 "laravel/framework": "^13.0",
