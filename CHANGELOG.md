@@ -14,6 +14,7 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
   `BOARD_TIME_MAX_RUNNING_HOURS` (board 97d8fdd).
 - Strefa `board`: klienci i projekty (etap 2) — wdrożenie uruchamia migrację tabel projektów, a `db:seed` dodaje
   słownik etapów projektu (board b4180d4).
+- Strefa `board`: zgłoszenia i SLA (etap 3) — wdrożenie uruchamia migrację tabel zgłoszeń i kolejek (board 6175bdb).
 
 ### Changed
 
