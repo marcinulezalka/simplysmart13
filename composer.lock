@@ -3715,7 +3715,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/shop",
-                "reference": "875dac7312bafed390f9d7162dae89a80f67cbc2"
+                "reference": "7f0b40e558824551457a44be8e077ea5b479ab98"
             },
             "require": {
                 "laravel/framework": "^13.0",
