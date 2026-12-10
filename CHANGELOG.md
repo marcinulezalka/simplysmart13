@@ -22,6 +22,8 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - Integracja poczty w strefie `board` (etap 6): skrzynka IMAP organizacji, synchronizacja na kolejce i w cronie
   (`board:mail:sync` w harmonogramie `polygon-cron`), import maili do zgłoszeń bez duplikatów; nowa zależność
   `webklex/php-imap` w `composer.lock` (board 6c68131).
+- Import danych startowych strefy `board` (etap 7): komenda `board:import` klientów i projektów z pliku CSV
+  (board 66780fb).
 
 ### Changed
 
