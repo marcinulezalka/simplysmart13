@@ -3532,7 +3532,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/board",
-                "reference": "dacd52a7cb9929374188acaf9480c662ee1eb7fd"
+                "reference": "4ecf1e58d359d02d3703b67be2f8f5096979076b"
             },
             "require": {
                 "laravel/framework": "^13.0",
@@ -3612,7 +3612,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "b9e50c5b08e279d7c145fe41a19d24471fe36407"
+                "reference": "414de3a012c07932ada41f989cad14b65f2ddda2"
             },
             "require": {
                 "directorytree/imapengine-laravel": "^1.3",
