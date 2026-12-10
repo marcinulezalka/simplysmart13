@@ -9,6 +9,9 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - Paczka `simplysmart/board` (etap 0): strefa zespołu `board` (`BOARD_SLUG`, domyślnie `/board`), logowanie kodem
   z e-maila i PIN-em, komenda `board:account:create`, role `owner`, `manager`, `developer`, `support`; wdrożenie
   uruchamia migrację tabel strefy (board 6ad2e27).
+- Strefa `board` w Fluent 2 (etap 1): własne ekrany logowania i blokady, powłoka z paskiem bocznym i navbarem, tryby
+  WCAG; nowe ustawienia `BOARD_WORK_HOURS_START`, `BOARD_WORK_HOURS_END`, `BOARD_WORK_DAYS`, `BOARD_SLA_DEFAULT_CLOCK`,
+  `BOARD_TIME_MAX_RUNNING_HOURS` (board 97d8fdd).
 
 ### Changed
 
