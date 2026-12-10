@@ -8,7 +8,7 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
 - Portal klienta paczki `simplysmart/board` (etap 8): strefa `board_client` pod `/portal` (`BOARD_CLIENT_SLUG`) dla
   osób klientów, z dostępem nadawanym w ustawieniach strefy `board`; wdrożenie uruchamia migrację jej tabel
-  (board 7df08a2, polygon 81a0069, shop 875dac7).
+  (board 351a3ce, polygon 81a0069, shop 875dac7).
 - Paczka `simplysmart/board` (etap 0): strefa zespołu `board` (`BOARD_SLUG`, domyślnie `/board`), logowanie kodem
   z e-maila i PIN-em, komenda `board:account:create`, role `owner`, `manager`, `developer`, `support`; wdrożenie
   uruchamia migrację tabel strefy (board 6ad2e27).
