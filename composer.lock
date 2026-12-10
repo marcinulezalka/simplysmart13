@@ -3277,7 +3277,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/board",
-                "reference": "f839a11bbbf10195341afc6282f7a36e1f4a34f6"
+                "reference": "7df08a2ebbbefde6039fad90f7de39989831c5e6"
             },
             "require": {
                 "laravel/framework": "^13.0",
@@ -3293,7 +3293,8 @@
             "extra": {
                 "laravel": {
                     "providers": [
-                        "Simplysmart\\Board\\Providers\\BoardServiceProvider"
+                        "Simplysmart\\Board\\Providers\\BoardServiceProvider",
+                        "Simplysmart\\Board\\Providers\\ClientPortalServiceProvider"
                     ]
                 }
             },
@@ -3357,7 +3358,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "2faf85f11a7bab5fdf56c5606e7ce36dafa6403d"
+                "reference": "81a00699a269e426c4d12efe3334251b1f33c1e4"
             },
             "require": {
                 "ext-bcmath": "*",
@@ -3459,7 +3460,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/shop",
-                "reference": "785a6dcf6216b9330ec4f85951670f06a5a99c02"
+                "reference": "875dac7312bafed390f9d7162dae89a80f67cbc2"
             },
             "require": {
                 "laravel/framework": "^13.0",
