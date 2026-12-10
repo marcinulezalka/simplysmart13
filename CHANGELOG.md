@@ -19,6 +19,9 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - Sejf haseł w strefie `board` (etap 5): wpisy szyfrowane osobnym kluczem `BOARD_VAULT_KEY` (`php artisan
   board:vault:key`), podgląd po PIN-ie konta, linki czasowe i dziennik dostępu; wdrożenie uruchamia migrację tabel
   sejfu, a klucz trzeba wygenerować na każdym serwerze i zachować jego kopię (board 7279bcc).
+- Integracja poczty w strefie `board` (etap 6): skrzynka IMAP organizacji, synchronizacja na kolejce i w cronie
+  (`board:mail:sync` w harmonogramie `polygon-cron`), import maili do zgłoszeń bez duplikatów; nowa zależność
+  `webklex/php-imap` w `composer.lock` (board 6c68131).
 
 ### Changed
 
