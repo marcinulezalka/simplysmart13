@@ -3858,7 +3858,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/shop",
-                "reference": "ee8ed7e7cb6fd218064440cfe4d2e1adeab41557"
+                "reference": "17002dfad3837a480dcf9e0bfa85c2437ddffde9"
             },
             "require": {
                 "intervention/image": "^4.4",
