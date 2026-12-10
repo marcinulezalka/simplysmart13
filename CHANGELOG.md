@@ -48,6 +48,10 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
 ### Security
 
+- Odbiór poczty IMAP na wspólnym kliencie polygonu (DirectoryTree/ImapEngine, nowa zależność
+  `directorytree/imapengine-laravel`) zamiast webklex: połączenie zawsze szyfrowane z weryfikacją certyfikatu, treść
+  maili zgłoszeń `simplysmart/board` szyfrowana w bazie, opcjonalny folder archiwum skrzynki; wdrożenie uruchamia
+  migrację board (polygon b9e50c5, board dacd52a).
 - Symfony 8.2.0 (`symfony/mailer`, `symfony/routing`, `symfony/http-kernel` i pozostałe): poprawki podatności — atak
   pośrodku mógł obejść `MAIL_REQUIRE_TLS` i wstrzyknąć odpowiedzi serwera po STARTTLS, a generowane adresy mogły
   wskazywać inny host.
