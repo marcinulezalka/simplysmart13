@@ -16,6 +16,9 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
   słownik etapów projektu (board b4180d4).
 - Strefa `board`: zgłoszenia i SLA (etap 3) — wdrożenie uruchamia migrację tabel zgłoszeń i kolejek (board 6175bdb).
 - Strefa `board`: czas pracy (etap 4) — wdrożenie uruchamia migrację tabel czasu pracy (board 89e0e5a).
+- Sejf haseł w strefie `board` (etap 5): wpisy szyfrowane osobnym kluczem `BOARD_VAULT_KEY` (`php artisan
+  board:vault:key`), podgląd po PIN-ie konta, linki czasowe i dziennik dostępu; wdrożenie uruchamia migrację tabel
+  sejfu, a klucz trzeba wygenerować na każdym serwerze i zachować jego kopię (board 7279bcc).
 
 ### Changed
 
