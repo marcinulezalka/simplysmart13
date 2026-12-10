@@ -4,6 +4,12 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Paczka `simplysmart/board` (etap 0): strefa zespołu `board` (`BOARD_SLUG`, domyślnie `/board`), logowanie kodem
+  z e-maila i PIN-em, komenda `board:account:create`, role `owner`, `manager`, `developer`, `support`; wdrożenie
+  uruchamia migrację tabel strefy (board 6ad2e27).
+
 ### Changed
 
 - `composer deploy -- <projekt>` sprawdza bramki projektu (`check:project`: lint, analiza, testy `Unit` i `Feature`)

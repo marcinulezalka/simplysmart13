@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "11473792b30d82ce9ef51cb7791c6f91",
+    "content-hash": "9730971ed77da06bfe9bb6e0b7abce2b",
     "packages": [
         {
             "name": "brick/math",
@@ -3270,6 +3270,85 @@
                 "source": "https://github.com/ramsey/uuid/tree/4.9.4"
             },
             "time": "2026-09-16T11:39:30+00:00"
+        },
+        {
+            "name": "simplysmart/board",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/simplysmart/board",
+                "reference": "6ad2e27614b11117db48a89563740497aff22b05"
+            },
+            "require": {
+                "laravel/framework": "^13.0",
+                "php": "^8.4",
+                "simplysmart/polygon": "@dev"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.27",
+                "phpstan/phpstan": "^2.1"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Simplysmart\\Board\\Providers\\BoardServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Simplysmart\\Board\\Database\\Seeders\\": "src/database/seeders/",
+                    "Simplysmart\\Board\\": "src/app/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Simplysmart\\Board\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "pint --test"
+                ],
+                "format": [
+                    "pint"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=512M"
+                ],
+                "check": [
+                    "@lint",
+                    "@analyse"
+                ]
+            },
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "Marcin Ulezalka",
+                    "email": "marcin.ulezalka@simplysmart.pl",
+                    "role": "Founder"
+                }
+            ],
+            "description": "Board: paczka zarządzania pracą zespołu na mechanizmie stref simplysmart/polygon — projekty, zgłoszenia z SLA, czas pracy, sejf haseł i integracja poczty (strefa board).",
+            "homepage": "https://github.com/marcinulezalka/simplysmart-board",
+            "keywords": [
+                "board",
+                "helpdesk",
+                "polygon",
+                "projects",
+                "simplysmart"
+            ],
+            "support": {
+                "issues": "https://github.com/marcinulezalka/simplysmart-board/issues",
+                "source": "https://github.com/marcinulezalka/simplysmart-board"
+            },
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
         },
         {
             "name": "simplysmart/polygon",
@@ -9403,6 +9482,7 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
+        "simplysmart/board": 20,
         "simplysmart/polygon": 20,
         "simplysmart/shop": 20
     },
