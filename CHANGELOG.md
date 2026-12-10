@@ -93,6 +93,8 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 
 ### Fixed
 
+- Strefa z pustym slugiem (np. `BOARD_SLUG=`) zajmuje stronę główną `/` zamiast stockowej strony powitalnej
+  Laravela (polygon 9c85623).
 - `APP_TIMEZONE` z `.env` działa (`simplysmart/polygon`): stockowy `config/app.php` ma na sztywno UTC, więc aplikacja liczyła czas o godzinę (latem dwie) wcześniej niż czas polski — np. wolne sloty, które już minęły, były pokazywane jako przyszłe.
 
 ## [13.0.0] - 2026-11-06
