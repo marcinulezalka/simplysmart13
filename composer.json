@@ -46,7 +46,8 @@
         "psr-4": {
             "Tests\\": "tests/",
             "Simplysmart\\Polygon\\Tests\\": "vendor/simplysmart/polygon/tests/",
-            "Simplysmart\\Board\\Tests\\": "vendor/simplysmart/board/tests/"
+            "Simplysmart\\Board\\Tests\\": "vendor/simplysmart/board/tests/",
+            "Simplysmart\\Shop\\Tests\\": "vendor/simplysmart/shop/tests/"
         }
     },
     "scripts": {
