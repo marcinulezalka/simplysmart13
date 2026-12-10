@@ -15,6 +15,7 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - Strefa `board`: klienci i projekty (etap 2) — wdrożenie uruchamia migrację tabel projektów, a `db:seed` dodaje
   słownik etapów projektu (board b4180d4).
 - Strefa `board`: zgłoszenia i SLA (etap 3) — wdrożenie uruchamia migrację tabel zgłoszeń i kolejek (board 6175bdb).
+- Strefa `board`: czas pracy (etap 4) — wdrożenie uruchamia migrację tabel czasu pracy (board 89e0e5a).
 
 ### Changed
 
