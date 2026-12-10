@@ -3755,7 +3755,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "b78a556640744551be0a2b8e0a9ab3f9ead25f0c"
+                "reference": "5e787d7ca7a4831b5223ec1023b1ca3e35da6eb9"
             },
             "require": {
                 "directorytree/imapengine-laravel": "^1.3",
@@ -3858,7 +3858,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/shop",
-                "reference": "2c5fb29f00b0e807349f88f4656e941cd12cf1f7"
+                "reference": "616dafcb542f7d125c52de2fbec2b12cd3435eb1"
             },
             "require": {
                 "intervention/image": "^4.4",
