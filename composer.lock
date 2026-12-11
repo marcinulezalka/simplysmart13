@@ -3755,7 +3755,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "ca01b40088827fe3d828b50752a71578730575b6"
+                "reference": "351df935757504159cdbe9e51d242338e6ec8391"
             },
             "require": {
                 "directorytree/imapengine-laravel": "^1.3",

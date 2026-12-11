@@ -114,7 +114,7 @@
         "deploy": [
             "Composer\\Config::disableProcessTimeout",
             "@composer run-script check:project @no_additional_args",
-            "@php vendor/bin/package-check",
+            "@php vendor/bin/package-check --changed",
             "@php vendor/bin/deploy"
         ]
     },
