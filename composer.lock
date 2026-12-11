@@ -3675,7 +3675,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/board",
-                "reference": "faae34c1ddc873fa29d10af7d057012f4c90c572"
+                "reference": "fc6523242be594f0923b00809b4696b3c87ed46d"
             },
             "require": {
                 "laravel/framework": "^13.0",
@@ -3755,7 +3755,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "351df935757504159cdbe9e51d242338e6ec8391"
+                "reference": "a5d8cd910b355d394f1692e9b11f8638c2f4689c"
             },
             "require": {
                 "directorytree/imapengine-laravel": "^1.3",
@@ -3858,7 +3858,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/shop",
-                "reference": "b0b6218201ea17999832902e17d5824ac06330b6"
+                "reference": "4a32a167768c3c8aafc721294c0c07270d4271e4"
             },
             "require": {
                 "intervention/image": "^4.4",
