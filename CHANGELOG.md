@@ -46,6 +46,11 @@ Format oparty na [Keep a Changelog](https://keepachangelog.com/pl/1.1.0/).
 - Ponowne przeliczenie kolejki tego samego dnia nie kończy się błędem bazy (polygon 18f8670).
 - Stała zmiana długości slotu od wybranego dnia obejmuje wszystkie dni tygodnia wykonawcy w jednostce (polygon 90f7fd9).
 
+### Fixed
+
+- Strona błędu 403 pokazuje właściwy komunikat (np. z `abort_unless`) zamiast gołego kodu „403”, z przyciskiem
+  „Wstecz”.
+
 ### Security
 
 - Odbiór poczty IMAP na wspólnym kliencie polygonu (DirectoryTree/ImapEngine, nowa zależność
