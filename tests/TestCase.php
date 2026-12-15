@@ -32,6 +32,12 @@ abstract class TestCase extends BaseTestCase
      */
     private array $installFiles = [];
 
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->app->setLocale('pl');
+    }
+
     protected function tearDown(): void
     {
         foreach ($this->installFiles as $path) {

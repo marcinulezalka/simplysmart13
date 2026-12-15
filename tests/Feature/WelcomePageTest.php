@@ -32,7 +32,6 @@ class WelcomePageTest extends TestCase
 
     public function test_welcome_page_shows_the_installation_card(): void
     {
-        $this->app->setLocale('pl');
         $version = $this->app->make(ApplicationVersion::class)->current();
         $this->assertNotNull($version);
 
@@ -66,7 +65,6 @@ class WelcomePageTest extends TestCase
 
     public function test_every_welcome_text_is_translated(): void
     {
-        $this->app->setLocale('pl');
         $keys = ['welcome.title_before', 'welcome.title_after', 'welcome.lead', 'welcome.inside', 'welcome.built_on', 'welcome.version'];
 
         foreach (self::FEATURES as $feature) {

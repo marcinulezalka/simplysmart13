@@ -26,7 +26,6 @@ class ForbiddenPageTest extends TestCase
 {
     public function test_forbidden_page_shows_the_exception_message(): void
     {
-        $this->app->setLocale('pl');
         $exception = new HttpException(403, 'Testowa wiadomość o braku dostępu.');
 
         $response = $this->view('errors.403', ['exception' => $exception]);
@@ -36,7 +35,6 @@ class ForbiddenPageTest extends TestCase
 
     public function test_forbidden_page_falls_back_to_default_text_when_exception_has_no_message(): void
     {
-        $this->app->setLocale('pl');
         $exception = new HttpException(403);
 
         $response = $this->view('errors.403', ['exception' => $exception]);
@@ -46,7 +44,6 @@ class ForbiddenPageTest extends TestCase
 
     public function test_forbidden_page_includes_a_back_button(): void
     {
-        $this->app->setLocale('pl');
         $exception = new HttpException(403, 'Komunikat.');
 
         $response = $this->view('errors.403', ['exception' => $exception]);
@@ -57,7 +54,6 @@ class ForbiddenPageTest extends TestCase
 
     public function test_every_forbidden_page_text_is_translated(): void
     {
-        $this->app->setLocale('pl');
         $keys = ['errors.403.eyebrow', 'errors.403.title', 'errors.403.lead', 'errors.back'];
 
         foreach ($keys as $key) {
