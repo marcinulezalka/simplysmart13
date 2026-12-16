@@ -4133,7 +4133,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "addc1c4402516dacbc77ffd4c9da68f4dca031cc"
+                "reference": "8b3a1e3e9735145fce1df8e0e3d5fff1276593c4"
             },
             "require": {
                 "barryvdh/laravel-dompdf": "^3.1",
