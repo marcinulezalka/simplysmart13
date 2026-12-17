@@ -4053,7 +4053,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/board",
-                "reference": "c85713d4f41de3b9f3e7ba8c8ced6a31a0f54e91"
+                "reference": "d3024b04ab5903d4eb58fe8fdfcb0f38d90e8e6e"
             },
             "require": {
                 "laravel/framework": "^13.0",
@@ -4133,7 +4133,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "8da50fafb0325e65caba189e45419a49b0c1917d"
+                "reference": "63abbc08373da301c2f6400bf2c381a74f1bc1b8"
             },
             "require": {
                 "barryvdh/laravel-dompdf": "^3.1",
