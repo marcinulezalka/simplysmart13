@@ -36,7 +36,7 @@ paczki używają jej własnego SCSS i tokenów, nigdy Tailwinda (Tailwind jest t
 ### `simplysmart/polygon`
 
 Paczka `require` — rdzeń: każda migracja (wliczając stockowe `users`, `cache`, `jobs` Laravela), modele bazowe,
-słowniki, organizacje, strefy, fakturowanie, kalendarz, assety oraz narzędzia wydań/wdrożeń. Mapa tematów:
+słowniki, organizacje, strefy, fakturowanie, kalendarz, assety. Mapa tematów:
 `vendor/simplysmart/polygon/docs/README.md`; reguły schematu i modeli: `docs/baza-danych.md`. Reguły dla projektu:
 
 - Brak `app/Models/`, `database/migrations/`, `database/seeders/` ani `database/factories/` tutaj. Konta strefy
@@ -79,9 +79,23 @@ każdej paczki w `../packages/`, i nigdy scalanym w jeden zestaw PHPUnit.
 
 Paczka `require-dev` (projektu i `polygon`) — silnik renderujący Wiki/Docs/Preview (`league/commonmark`,
 `MarkdownRenderer`, `LivePageLoader`, `PreviewExample`): nigdy instalowana na produkcji
-(`DEPLOY_WITHOUT=wiki` w konfiguracji każdego wdrażanego projektu — `infrastructure/deploy/vendors/`). Komenda
+(`DEPLOY_WITHOUT=deploy,wiki` w scentralizowanej konfiguracji każdego wdrażanego projektu — `simplysmart/deploy`
+niżej). Komenda
 `php artisan wiki:export` zapisuje statyczny artefakt, który polygon serwuje bez niej. Szczegóły:
 `vendor/simplysmart/polygon/docs/dokumentacja.md`.
+
+### `simplysmart/deploy`
+
+Paczka `require-dev` (projektu, bez zależności od Laravela ani innych paczek simplysmart) — narzędzia wydań
+(`vendor/bin/version-release`) i wdrożeń (`vendor/bin/deploy`, `vendor/bin/composer-private`,
+`vendor/bin/package-check`), wydzielone z `simplysmart/polygon`. Nigdy instalowana na produkcji — jak `wiki`,
+wymaga `DEPLOY_WITHOUT=deploy,wiki` w konfiguracji każdego wdrażanego projektu. Konfiguracja wdrożeń
+(`infrastructure/deploy/vendors/`, `infrastructure/deploy/package-check.json`) jest scentralizowana w samej paczce
+(`vendor/simplysmart/deploy/infrastructure/`, poza repozytorium), wspólna dla całego środowiska simplysmart zamiast
+osobnej kopii na projekt; `ProjectConfig::vendorsDirectory()` ją rozwiązuje, a `__DIR__`-względne stałe działają
+tylko dzięki temu, że lokalne paczki są zawsze repozytorium `path` z `"symlink": true` — mechanizm nigdy nie działa
+na serwerze/CI (`composer install --no-dev` go tam nie instaluje; na serwer trafia wyłącznie `remote.sh` przez
+`ssh … bash -s`). Szczegóły: `vendor/simplysmart/deploy/docs/deploy.md`.
 
 ## Tłumaczenia
 

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e8eb940423b245055effd904b0edd961",
+    "content-hash": "448d88019b6e4ea127c6ab64c3a0e562",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -4133,7 +4133,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "c0750f100ca4ee76ddd361d820256793cc0de282"
+                "reference": "4d5f7c5c84197054e4343a5879b2985c98e7808c"
             },
             "require": {
                 "barryvdh/laravel-dompdf": "^3.1",
@@ -4152,11 +4152,7 @@
                 "simplysmart/wiki": "@dev"
             },
             "bin": [
-                "bin/composer-private",
-                "bin/deploy",
-                "bin/package-check",
-                "bin/polygon-cron",
-                "bin/version-release"
+                "bin/polygon-cron"
             ],
             "type": "library",
             "extra": {
@@ -10372,12 +10368,91 @@
             "time": "2026-10-04T05:50:08+00:00"
         },
         {
+            "name": "simplysmart/deploy",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/simplysmart/deploy",
+                "reference": "2569b7eb06736ee35beae017c5c93c07ebe424c4"
+            },
+            "require": {
+                "php": "^8.4"
+            },
+            "require-dev": {
+                "laravel/pint": "^1.27",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.5"
+            },
+            "bin": [
+                "bin/deploy",
+                "bin/composer-private",
+                "bin/package-check",
+                "bin/version-release"
+            ],
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Simplysmart\\Deploy\\": "src/app/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Simplysmart\\Deploy\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "pint --test"
+                ],
+                "format": [
+                    "pint"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=512M"
+                ],
+                "test": [
+                    "phpunit"
+                ],
+                "check": [
+                    "@lint",
+                    "@analyse",
+                    "@test"
+                ]
+            },
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "Marcin Ulezalka",
+                    "email": "marcin.ulezalka@simplysmart.pl",
+                    "role": "Founder"
+                }
+            ],
+            "description": "Deploy: wydania i wdrożenia środowiska simplysmart (release, deploy, paczki prywatne, bramki paczek) — bez zależności od Laravela ani od innych paczek simplysmart.",
+            "homepage": "https://github.com/marcinulezalka/simplysmart-deploy",
+            "keywords": [
+                "deploy",
+                "dev",
+                "release",
+                "simplysmart"
+            ],
+            "support": {
+                "issues": "https://github.com/marcinulezalka/simplysmart-deploy/issues",
+                "source": "https://github.com/marcinulezalka/simplysmart-deploy"
+            },
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
             "name": "simplysmart/wiki",
             "version": "dev-main",
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/wiki",
-                "reference": "545a70a70e0ced33f54651406782c6ba3139e463"
+                "reference": "71185de02ae87300cc8b915f7ae872ccb38f8bfa"
             },
             "require": {
                 "laravel/framework": "^13.0",
@@ -10641,6 +10716,7 @@
     "minimum-stability": "stable",
     "stability-flags": {
         "simplysmart/board": 20,
+        "simplysmart/deploy": 20,
         "simplysmart/polygon": 20,
         "simplysmart/shop": 20,
         "simplysmart/wiki": 20
