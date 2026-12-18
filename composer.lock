@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9730971ed77da06bfe9bb6e0b7abce2b",
+    "content-hash": "e8eb940423b245055effd904b0edd961",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -4133,7 +4133,7 @@
             "dist": {
                 "type": "path",
                 "url": "../packages/simplysmart/polygon",
-                "reference": "f3db873a38acdd92c512f7b0f23dc8339a2d851f"
+                "reference": "c0750f100ca4ee76ddd361d820256793cc0de282"
             },
             "require": {
                 "barryvdh/laravel-dompdf": "^3.1",
@@ -4141,7 +4141,6 @@
                 "ext-bcmath": "*",
                 "ext-intl": "*",
                 "laravel/framework": "^13.0",
-                "league/commonmark": "^2.7",
                 "php": "^8.4",
                 "spatie/laravel-permission": "^8.3"
             },
@@ -4149,7 +4148,8 @@
                 "fakerphp/faker": "^1.23",
                 "laravel/pint": "^1.27",
                 "phpstan/phpstan": "^2.1",
-                "phpunit/phpunit": "^12.5"
+                "phpunit/phpunit": "^12.5",
+                "simplysmart/wiki": "@dev"
             },
             "bin": [
                 "bin/composer-private",
@@ -10372,6 +10372,92 @@
             "time": "2026-10-04T05:50:08+00:00"
         },
         {
+            "name": "simplysmart/wiki",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../packages/simplysmart/wiki",
+                "reference": "545a70a70e0ced33f54651406782c6ba3139e463"
+            },
+            "require": {
+                "laravel/framework": "^13.0",
+                "league/commonmark": "^2.7",
+                "php": "^8.4",
+                "simplysmart/polygon": "@dev"
+            },
+            "require-dev": {
+                "fakerphp/faker": "^1.23",
+                "laravel/pint": "^1.27",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.5"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Simplysmart\\Wiki\\Providers\\WikiServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Simplysmart\\Wiki\\": "src/app/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Simplysmart\\Wiki\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "pint --test"
+                ],
+                "format": [
+                    "pint"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=512M"
+                ],
+                "test": [
+                    "phpunit"
+                ],
+                "check": [
+                    "@lint",
+                    "@analyse",
+                    "@test"
+                ]
+            },
+            "license": [
+                "proprietary"
+            ],
+            "authors": [
+                {
+                    "name": "Marcin Ulezalka",
+                    "email": "marcin.ulezalka@simplysmart.pl",
+                    "role": "Founder"
+                }
+            ],
+            "description": "Wiki: deweloperski silnik renderowania Wiki/Docs/Preview dla simplysmart/polygon (Markdown, żywy podgląd, eksport statyczny) — nigdy nie instalowany na produkcji.",
+            "homepage": "https://github.com/marcinulezalka/simplysmart-wiki",
+            "keywords": [
+                "dev",
+                "documentation",
+                "markdown",
+                "polygon",
+                "simplysmart",
+                "wiki"
+            ],
+            "support": {
+                "issues": "https://github.com/marcinulezalka/simplysmart-wiki/issues",
+                "source": "https://github.com/marcinulezalka/simplysmart-wiki"
+            },
+            "transport-options": {
+                "symlink": true,
+                "relative": true
+            }
+        },
+        {
             "name": "staabm/side-effects-detector",
             "version": "1.0.5",
             "source": {
@@ -10556,7 +10642,8 @@
     "stability-flags": {
         "simplysmart/board": 20,
         "simplysmart/polygon": 20,
-        "simplysmart/shop": 20
+        "simplysmart/shop": 20,
+        "simplysmart/wiki": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,

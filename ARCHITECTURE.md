@@ -62,7 +62,11 @@ Każda strefa jest rejestrowana przez provider swojej paczki, rozszerzający `Zo
 — domyślny guard `web` jest tylko dla kont frontendu `users`. Polygon nie ma własnych widoków ekranów stref (poza
 layoutem Wiki/Docs/Preview, `docs/dokumentacja.md`, publiczną stroną startową przed premierą `polygon.home`,
 `public.php`, i publicznymi artykułami `polygon.articles.show`, `docs/artykuly.md`): ekrany logowania, konta i maile
-dostarcza paczka strefy (`views` / `mail.views`). Role pochodzą z katalogu ról plików instalacyjnych, osobno dla
+dostarcza paczka strefy (`views` / `mail.views`). Trasy, kontroler, widoki i rejestr źródeł Wiki/Docs/Preview są zawsze
+w polygonie; samo renderowanie Markdown (`league/commonmark`) i żywych przykładów Preview jest za kontraktami
+polygonu i żyje w osobnej paczce `simplysmart/wiki` — wyłącznie `require-dev`, nigdy instalowana na produkcji
+(`composer install --no-dev`). Bez niej polygon serwuje artefakt wyeksportowany wcześniej komendą `wiki:export`
+(`docs/dokumentacja.md` → „Renderowanie: żywe (dev) albo statyczne (produkcja)”). Role pochodzą z katalogu ról plików instalacyjnych, osobno dla
 każdego guardu strefy.
 
 Testy mechanizmu stref używają fikstur `alpha`, `beta`, `gamma` i `open` (polygon `tests/Fixtures/Zones`,
@@ -70,6 +74,14 @@ Testy mechanizmu stref używają fikstur `alpha`, `beta`, `gamma` i `open` (poly
 uruchamianym tutaj na paczkę przez `vendor/bin/package-check` (`php artisan test
 vendor/simplysmart/<paczka>/tests/Integration`) — tylko dla paczek zainstalowanych w tym projekcie, nigdy dla
 każdej paczki w `../packages/`, i nigdy scalanym w jeden zestaw PHPUnit.
+
+### `simplysmart/wiki`
+
+Paczka `require-dev` (projektu i `polygon`) — silnik renderujący Wiki/Docs/Preview (`league/commonmark`,
+`MarkdownRenderer`, `LivePageLoader`, `PreviewExample`): nigdy instalowana na produkcji
+(`DEPLOY_WITHOUT=wiki` w konfiguracji każdego wdrażanego projektu — `infrastructure/deploy/vendors/`). Komenda
+`php artisan wiki:export` zapisuje statyczny artefakt, który polygon serwuje bez niej. Szczegóły:
+`vendor/simplysmart/polygon/docs/dokumentacja.md`.
 
 ## Tłumaczenia
 
