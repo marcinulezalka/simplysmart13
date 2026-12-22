@@ -21,9 +21,7 @@
         "php": "^8.4",
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
-        "simplysmart/board": "@dev",
-        "simplysmart/polygon": "@dev",
-        "simplysmart/shop": "@dev"
+        "simplysmart/polygon": "@dev"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -46,9 +44,7 @@
     "autoload-dev": {
         "psr-4": {
             "Tests\\": "tests/",
-            "Simplysmart\\Polygon\\Tests\\": "vendor/simplysmart/polygon/tests/",
-            "Simplysmart\\Board\\Tests\\": "vendor/simplysmart/board/tests/",
-            "Simplysmart\\Shop\\Tests\\": "vendor/simplysmart/shop/tests/"
+            "Simplysmart\\Polygon\\Tests\\": "vendor/simplysmart/polygon/tests/"
         }
     },
     "scripts": {
